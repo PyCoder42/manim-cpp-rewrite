@@ -45,7 +45,7 @@ jobs:
         run: ./tools/release/package_binaries.sh build/release dist
 
       - name: Upload Release Artifact
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
           name: manim-cpp-${{ runner.os }}
           path: dist/*.tar.gz
